@@ -61,11 +61,11 @@
     {
       "name": "Regram",
       "bundleIdentifier": "app.swiftgram.ios",
-      "version": "13.1.2",
-      "versionDate": "2026-11-03",
-      "versionDescription": "## 更新内容\n- 新增群内定向屏蔽：仅隐藏指定成员在所选群中的消息，按账号保存；可从群内头像菜单、群资料页及 Regram Pro 隐私页管理。\n- 新增群聊特别提醒：指定成员发言时提醒，屏蔽和内容过滤优先；可从群资料页或 Regram Pro 通知页添加成员。\n- 修复成员管理页面的返回和关闭，选群、选成员使用原生导航；修复已选成员重复出现、返回后人数与状态未刷新，显示当前群名及提醒状态。\n- 多个视频合并发送时，每个缩略图独立显示时长，下载过程中和远程 HLS 视频也保留已知时长。\n- 改进顶部全局搜索连续输入的响应，查询结果继续在后台排版和绘制。\n- 修复视频相册保存的成功提示与实际结果不一致；系统拒绝原格式时尝试兼容导出，HLS 保存优先选择兼容画质。\n## 构建与验证\n- Xcode 27.1（27A9275）完成 `//Telegram:Regram` 完整 arm64 Release，构建前后 34,493 份跟踪文件、子模块及生成配置摘要一致。\n- 83 项自动检查、39 项界面流程断言、3 项普通群筛选断言、5 项版本规则和 7 项构建配置检查通过。\n- 主应用与六个扩展、12 个 arm64 Mach-O 的严格 ad-hoc 签名、12 份匹配 dSYM、零描述文件、三语资源、字体许可及符号归档 CRC 校验通过。\n- 七个 Bundle 的安装身份、完整 entitlements 及 URL schemes 与 b34645 一致。\n构建源码：`c2a61663a5a7bd3c1bd0336d355d2689942c2819`\nRelease 对应提交：`bfb7ff5ee8464141f2530c9c7f8eed36864d1bfa`（与构建源码之间仅有文档更新）\n文件：`Regram-13.1.2-b34646.ipa`\n大小：78,632,322 字节\nSHA-256：`a4f42a12f60881c262f55f1e1d843f30557c2e94737417882e242f09abfc5131`",
-      "size": 78632322,
-      "downloadURL": "https://github.com/RegramDev/Regram-ios/releases/download/v13.1.2-b34646/Regram-13.1.2-b34646.ipa",
+      "version": "13.2",
+      "versionDate": "2026-11-07",
+      "versionDescription": "## 更新内容\n- 修复相机初始化时设置拍照尺寸引起的闪退；在相机切换和模式切换后重新校验支持的尺寸，系统拒绝时保留默认设置。\n- 修复文件夹标签颜色重启后恢复的问题：按账号保存本机颜色，启动同步和实时更新后继续保留，支持明确选择「无标签」。\n- 新增本地音频按语音消息发送：从聊天附件选择单个 MP3、M4A、OGG、Opus 等音频，选择「以语音消息发送」后进入原生试听预览，点击发送才发出；支持取消，单个最长 60 分钟。\n## 构建与验证\n- Xcode 27.1（27A9275）完成 `//Telegram:Regram` 完整 arm64 Release；构建前后 38,197 份跟踪文件、子模块、兼容补丁及生成配置摘要一致。\n- 修复源码通过 86 项项目检查；另有 17 项文件夹颜色持久化检查、7 项相机异常边界检查及配置顺序回归、9 个实际音频样本转换与草稿重开／取消回归通过；5 项版本声明检查通过。\n- 主应用与六个扩展、严格 ad-hoc 签名、12 份匹配 dSYM、零描述文件、三语资源及字体许可校验通过。\n- 七个 Bundle 的安装标识、完整 entitlements 及 URL schemes 与已发布的 b34648 一致。\n构建源码：`a5630dbc9ee9100c27396acd7e8ba2c9cc418018`\nRelease 对应提交：`11bd181fb6e013a59b5a6e5b1bd714920a92569c`（与构建源码之间仅有文档更新）\n文件：`Regram-13.2-b34649.ipa`\n大小：84,023,083 字节\nSHA-256：`fac2e149e17e0d2164f3091ff67d9f74317a6db769ddf915f28a5b6267324b99`\n[修复与构建记录](https://github.com/RegramDev/Regram-ios/blob/11bd181fb6e013a59b5a6e5b1bd714920a92569c/docs/camera-folder-colors-voice-import.md)",
+      "size": 84023083,
+      "downloadURL": "https://github.com/RegramDev/Regram-ios/releases/download/v13.2-b34649/Regram-13.2-b34649.ipa",
       "developerName": "RegramDev",
       "localizedDescription": "基于 Telegram iOS 源码维护的非官方客户端，提供消息管理、隐私控制、翻译、语音识别和界面定制。",
       "iconURL": "https://raw.githubusercontent.com/RegramDev/Regram-ios/master/Regram/RGBranding/AppIcons.xcassets/RGConversation.appiconset/RGConversation-light.png"
