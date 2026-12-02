@@ -8,6 +8,9 @@
 - [Aidoku](https://github.com/Aidoku/Aidoku)
 - [Reza（原 Regram）](https://github.com/RegramDev/Regram-ios)（源内暂沿用 Regram 名称，同时匹配两种 IPA 文件名）
 - [FluxDO](https://github.com/Lingyan000/fluxdo)
+- [酷安](https://github.com/coolapk-desktop/coolapk-desktop)
+
+[Reloc](https://github.com/Reukix/Reloc) 暂未收录：检查时上游已声明停止维护，所有 Release 均无可下载的 IPA 附件。
 
 ## 使用
 

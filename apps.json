@@ -81,6 +81,18 @@
       "developerName": "Lingyan000",
       "localizedDescription": "基于 Flutter 开发的 Linux.do 第三方客户端，支持论坛浏览、发帖回复、搜索和通知。",
       "iconURL": "https://raw.githubusercontent.com/Lingyan000/fluxdo/main/ios/Runner/Assets.xcassets/AppIcon.appiconset/AppIcon-Light-1024x1024.png"
+    },
+    {
+      "name": "酷安",
+      "bundleIdentifier": "com.coolapk.desktop",
+      "version": "1.49.0",
+      "versionDate": "2026-11-30",
+      "versionDescription": "# v1.49.0 更新日志\n比较范围：`v1.48.0 → v1.49.0`\n## 新增\n- 支持 HDR 图片显示，默认开启，可在内容偏好中关闭。\n- 支持用 `Ctrl+Shift+T` 恢复最近关闭的标签页。\n## 优化\n- 调整桌面图片查看器顶栏，看图时可以直接拖动和控制窗口。\n## 修复\n- 修复选中动态用户名时误跳转的问题，个人主页支持右键复制用户名。\n- 修复装备页保存或移除装备时提示「请求不合法」，以及 Android 装备缩略图破图的问题。",
+      "size": 8953801,
+      "downloadURL": "https://github.com/coolapk-desktop/coolapk-desktop/releases/download/v1.49.0/coolapk-v1.49.0-ios-arm64-unsigned.ipa",
+      "developerName": "coolapk-desktop",
+      "localizedDescription": "酷安社区的第三方跨平台客户端。",
+      "iconURL": "https://raw.githubusercontent.com/coolapk-desktop/coolapk-desktop/main/src-tauri/icons/icon.png"
     }
   ]
 }
