@@ -6,7 +6,7 @@
 - [TiebaPure-iOS16](https://github.com/2218164692/TiebaPure-iOS16)
 - [PureLive](https://github.com/liuchuancong/pure_live)
 - [Aidoku](https://github.com/Aidoku/Aidoku)
-- [Regram](https://github.com/RegramDev/Regram-ios)
+- [Reza（原 Regram）](https://github.com/RegramDev/Regram-ios)（源内暂沿用 Regram 名称，同时匹配两种 IPA 文件名）
 
 ## 使用
 

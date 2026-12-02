@@ -64,6 +64,22 @@ class UpdateSourceTests(unittest.TestCase):
 
         self.assertEqual("1.4.5.1", version)
 
+    def test_regram_config_selects_renamed_reza_before_legacy_release(self):
+        config = next(
+            app for app in update_source.load_json(SCRIPT.parents[1] / "config/apps.json")
+            if app["repository"] == "RegramDev/Regram-ios"
+        )
+        releases = [
+            {"assets": [{"name": "Reza-13.2-b34666.ipa.sha256"},
+                        {"name": "Reza-13.2-b34666.ipa"}]},
+            {"assets": [{"name": "Regram-13.2-b34665.ipa"}]},
+        ]
+
+        _, asset = update_source.select_release_asset(releases, config["assetPattern"])
+        self.assertEqual("Reza-13.2-b34666.ipa", asset["name"])
+        _, legacy = update_source.select_release_asset(releases[1:], config["assetPattern"])
+        self.assertEqual("Regram-13.2-b34665.ipa", legacy["name"])
+
 
 if __name__ == "__main__":
     unittest.main()
