@@ -45,5 +45,14 @@
     "iconURL": "https://raw.githubusercontent.com/RegramDev/Regram-ios/master/Regram/RGBranding/AppIcons.xcassets/RGConversation.appiconset/RGConversation-light.png",
     "assetPattern": "^(?:Regram|Reza)-[0-9]+(?:\\.[0-9]+)+-b[0-9]+\\.ipa$",
     "versionPattern": "^v?([0-9]+(?:\\.[0-9]+)+)-b[0-9]+$"
+  },
+  {
+    "name": "FluxDO",
+    "repository": "Lingyan000/fluxdo",
+    "bundleIdentifier": "com.github.lingyan000.fluxdo",
+    "developerName": "Lingyan000",
+    "localizedDescription": "基于 Flutter 开发的 Linux.do 第三方客户端，支持论坛浏览、发帖回复、搜索和通知。",
+    "iconURL": "https://raw.githubusercontent.com/Lingyan000/fluxdo/main/ios/Runner/Assets.xcassets/AppIcon.appiconset/AppIcon-Light-1024x1024.png",
+    "assetPattern": "^fluxdo-unsigned\\.ipa$"
   }
 ]

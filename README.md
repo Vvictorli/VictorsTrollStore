@@ -7,6 +7,7 @@
 - [PureLive](https://github.com/liuchuancong/pure_live)
 - [Aidoku](https://github.com/Aidoku/Aidoku)
 - [Reza（原 Regram）](https://github.com/RegramDev/Regram-ios)（源内暂沿用 Regram 名称，同时匹配两种 IPA 文件名）
+- [FluxDO](https://github.com/Lingyan000/fluxdo)
 
 ## 使用
 
